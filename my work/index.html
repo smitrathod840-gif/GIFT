@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Ishu ❤️</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Dancing+Script:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            background: #fff8f5;
+            color: #704454;
+            font-family: 'Playfair Display', serif;
+            overflow-x: hidden;
+        }
+
+        .cover {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #ffe1e9, #fff8f5, #fbd8df);
+        }
+
+        .small {
+            letter-spacing: 3px;
+            font-size: 11px;
+            color: #bb718a;
+        }
+
+        .script,
+        .heading {
+            font-family: 'Dancing Script', cursive;
+            color: #c45b80;
+        }
+
+        .script {
+            font-size: 65px;
+            margin: 20px 0
+        }
+
+        .cover p {
+            font-size: 15px;
+            line-height: 2
+        }
+
+        .btn {
+            background: #c96b8b;
+            color: white;
+            border: 0;
+            padding: 14px 27px;
+            border-radius: 50px;
+            margin-top: 22px;
+            font-family: inherit;
+            cursor: pointer;
+            font-size: 14px;
+            box-shadow: 0 6px 20px #e8b1c4;
+            transition: .3s;
+        }
+
+        .btn:active {
+            transform: scale(.95)
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 5;
+            background: #fff8f5;
+            padding: 15px 5px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 1px solid #f3dce3;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #a95776;
+            font-size: 11px;
+        }
+
+        section {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .heading {
+            font-size: 46px;
+            margin-bottom: 20px;
+        }
+
+        .line {
+            width: 55px;
+            height: 2px;
+            background: #dfa4b7;
+            margin: 20px auto;
+        }
+
+        .box {
+            max-width: 650px;
+            margin: 25px auto;
+            padding: 35px 25px;
+            background: white;
+            border: 1px solid #f5dce4;
+            border-radius: 25px;
+            box-shadow: 0 10px 35px #e8c5d033;
+        }
+
+        .box p {
+            line-height: 2;
+            font-size: 15px;
+            white-space: pre-line;
+        }
+
+        #story {
+            background: #fff0f4
+        }
+
+        #memories {
+            background: #fff8f5
+        }
+
+        #dreams {
+            background: #fdf0f1
+        }
+
+        #letter {
+            background: #fff4f0
+        }
+
+        #reasons {
+            background: #fff0f5
+        }
+
+        #promises {
+            background: #fff8f5
+        }
+
+        #secret {
+            background: #fdf0f1
+        }
+
+        .timeline {
+            max-width: 550px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .timeline div {
+            padding: 20px;
+            margin: 15px 0;
+            background: white;
+            border-left: 3px solid #d989a5;
+            border-radius: 12px;
+            line-height: 1.8;
+        }
+
+        /* PHOTO GALLERY */
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+            max-width: 600px;
+            margin: 30px auto;
+        }
+
+        .photo-card {
+            background: white;
+            padding: 10px;
+            border-radius: 16px;
+            box-shadow: 0 5px 18px #dba9bb55;
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .note {
+            font-family: 'Dancing Script', cursive;
+            font-size: 28px;
+            color: #c15e80;
+            margin: 20px;
+        }
+
+        .hidden {
+            display: none !important
+        }
+
+        /* REASONS AND PROMISES */
+
+        .writing-card {
+            max-width: 650px;
+            margin: 25px auto;
+            padding: 30px 25px;
+            background: white;
+            border: 1px solid #f5dce4;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px #e8c5d033;
+            text-align: left;
+        }
+
+        .writing-card h3 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 30px;
+            color: #c45b80;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .writing-card p {
+            font-size: 15px;
+            line-height: 2;
+            white-space: pre-line;
+        }
+
+        .writing-card textarea {
+            width: 100%;
+            min-height: 180px;
+            padding: 15px;
+            border: 1px solid #e8b1c4;
+            border-radius: 15px;
+            font-family: inherit;
+            font-size: 14px;
+            line-height: 1.8;
+            resize: vertical;
+            outline: none;
+            color: #704454;
+            background: #fff8fa;
+        }
+
+        .writing-card textarea:focus {
+            border-color: #c45b80;
+        }
+
+        .writing-card .btn {
+            display: block;
+            margin: 18px auto 0;
+        }
+
+        .saved-note {
+            text-align: center;
+            font-size: 12px;
+            color: #bb718a;
+            margin-top: 12px;
+        }
+
+        /* SECRET LETTER */
+
+        .envelope {
+            font-size: 85px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .envelope:active {
+            transform: scale(.9)
+        }
+
+        .secret-message {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 550px;
+            margin: 20px auto;
+            line-height: 2;
+        }
+
+        /* FINAL SURPRISE */
+
+        #final {
+            padding: 30px 5px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 43px;
+            color: #c54c78;
+            animation: appear 1.5s ease;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: scale(.5)
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1)
+            }
+        }
+
+        /* FLOATING HEARTS */
+
+        .heart {
+            position: fixed;
+            bottom: -30px;
+            color: #e89ab3;
+            pointer-events: none;
+            animation: float 8s linear forwards;
+            z-index: 10;
+        }
+
+        @keyframes float {
+            to {
+                transform: translateY(-110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* PROPOSAL */
+
+        .proposal-section {
+            background: linear-gradient(135deg, #ffe1e9, #fff8f5);
+        }
+
+        .proposal-box {
+            max-width: 600px;
+            border-radius: 28px;
+            padding: 40px 20px;
+        }
+
+        .proposal-ring {
+            font-size: 65px;
+            margin-bottom: 15px;
+        }
+
+        .proposal-box h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #c45b80;
+            font-size: 38px;
+            margin: 25px 0;
+        }
+
+        .proposal-box p {
+            color: #92536f;
+            line-height: 2;
+        }
+
+        .proposal-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .yes-btn {
+            background: #d65c8b
+        }
+
+        .no-btn {
+            background: #f3d5df;
+            color: #9b4567
+        }
+
+        #proposal-message {
+            color: #c45b80;
+            font-family: 'Dancing Script', cursive;
+            font-size: 30px;
+            margin-top: 25px;
+        }
+
+        footer {
+            padding: 35px;
+            text-align: center;
+            background: #f9e3e9;
+            line-height: 2;
+            font-size: 13px;
+        }
+
+        @media(max-width:450px) {
+            .script {
+                font-size: 52px
+            }
+
+            .heading {
+                font-size: 39px
+            }
+
+            .photo-card img {
+                height: 160px
+            }
+
+            .proposal-box h1 {
+                font-size: 32px
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HOME -->
+
+    <div class="cover">
+
+        <div class="small">A LITTLE WORLD MADE FOR YOU BACCHA ISHUDAA</div>
+
+        <div style="font-size:45px;margin-top:20px">🦋</div>
+
+        <h1 class="script">FOR MY BETTU♡</h1>
+
+        <p>
+            YOU ARE MY ALL TIME FAVOURITE GIRL MY BACCHII,<br>
+            MY SPECIAL PERSON IN MY LIFE IT'S JUST ONE & ONLY YOU BACCCHA ISHUDAAAA.
+        </p>
+
+        <button class="btn" onclick="goTo('story')">
+            OPEN YOUR GIFT BACCHAA ♡
+        </button>
+
+        <p style="margin-top:35px;color:#bd8296">
+            MADE WITH LOVE BY AAPKA GADHEDA SMITTT
+        </p>
+
+    </div>
+
+    <nav>
+        <a href="#story">OUR STORY</a>
+        <a href="#memories">MEMORIES</a>
+        <a href="#dreams">DREAMS</a>
+        <a href="#letter">LOVE LETTER</a>
+        <a href="#reasons">REASONS</a>
+        <a href="#promises">PROMISES</a>
+    </nav>
+
+    <!-- OUR STORY -->
+
+    <section id="story">
+
+        <div class="small">CHAPTER ONE</div>
+        <h2 class="heading">Our Story ♡</h2>
+        <div class="line"></div>
+
+        <div class="box">
+
+            <p>Ishu bachha meri life ki sabse beautiful story aap ho yaar
+
+                Bachha jab se aap meri life mein aaye ho meri life puri ekdum mast amazing beautiful happy happy ho gayi
+                hai yaar bachha
+
+                Thank you so much for coming into my life
+
+                Love you so much mera bachha
+
+                Aise hi meri life mein hamesha rehna
+
+                Har ek story mein mera hissa banke rehna
+
+                Har ek khushiyan har ek happiness har ek sadness har sukh dukh mein meri story mein mera saath dena
+
+                I love you so much bachha muah baby ❤️</p>
+
+        </div>
+
+        <div class="timeline">
+
+            <div>♡ THE DAY WE FIRST STARTED TALKING 5-6-26</div>
+
+            <div>♡ THE DAY YOU BECAME SPECIAL FOR ME 6-6-26 & 17-6-26</div>
+
+            <div>♡ ALL OUR CONVERSATIONS GUSSA PAGALPANTI PYAR CARE</div>
+
+            <div>♡ ALL THE BEAUTIFUL MEMORIES YET TO COME BABBEEE</div>
+
+        </div>
+
+    </section>
+
+    <!-- MEMORIES -->
+
+    <section id="memories">
+
+        <div class="small">SPECIAL MOMENTS</div>
+        <h2 class="heading">Our Memories 📸</h2>
+        <div class="line"></div>
+
+        <div class="gallery">
+
+            <div class="photo-card">
+                <img src="IMAGES/image1.png" alt="Memory 1">
+            </div>
+
+            <div class="photo-card">
+                <img src="IMAGES/image2.png" alt="Memory 2">
+            </div>
+
+            <div class="photo-card">
+                <img src="IMAGES/image3.png" alt="Memory 3">
+            </div>
+
+            <div class="photo-card">
+                <img src="IMAGES/iamge4.png" alt="Memory 4">
+            </div>
+
+            <div class="photo-card">
+                <img src="IMAGES/image6.webp" alt="Memory 5">
+            </div>
+
+            <div class="photo-card">
+                <img src="IMAGES/iamge5.png" alt="Memory 6">
+            </div>
+
+        </div>
+
+        <p class="note">
+            WE WILL MAKE MORE MEMORIES, MORE SMILES, MORE OF US BACCHA ♡
+        </p>
+
+    </section>
+
+    <!-- DREAMS TOGETHER -->
+
+    <section id="dreams">
+
+        <div class="small">CHAPTER TWO</div>
+        <h2 class="heading">Dreams Together 🌙</h2>
+        <div class="line"></div>
+
+        <div class="box">
+
+            <p>Baby hum dono ne hamare bahut saare sapne dekhe hain bachha aur woh saare sapne hum dono milkar poore kar
+                denge bachha
+
+                Hum aise hi hamesha saath rahenge bachha haste khelte aur ek dusre ki takleef mein sukh dukh mein
+                hamesha ek dusre ka saath denge bachha
+
+                Aur hamare saare sapne jo hain woh hum sab milkar poore karenge bachha
+
+                Love you so much bachha
+
+                Hamare saare sapne poore honge bachha ❤️</p>
+
+            <div class="note">Our story is still being written ♡</div>
+
+        </div>
+
+    </section>
+
+    <!-- LOVE LETTER -->
+
+    <section id="letter">
+
+        <div class="small">A LETTER FROM MY HEART</div>
+        <h2 class="heading">A Letter For You Babbee 💌</h2>
+        <div class="line"></div>
+
+        <div class="box">
+
+            <p>Baby aapke nakhre aapka gussa aapka pyaar aapki care ye sab mujhe bahut pasand hai
+
+                I love you so much bachha ye sab karne ke liye itna pyaar dene ke liye love you love you love you so
+                much bachha
+
+                Hamesha mere saath rehne ke liye I love you so much bachha
+
+                Ye aap nahi jaante ki aap mere liye kitne special ho par bachha aap mere liye bahut bahut bahut bahut
+                special person ho yaar
+
+                Aapse baat ho jaaye toh dil khush ho jaata hai poora din ekdum mast ho jaata hai
+
+                Jab aapse baat nahi hoti na toh poora din bekaar ho jaata hai yaar bachha aap khud hi soch lo
+
+                Aapko dekhe bagair mujhe chain nahi milta yaar aapko ek baar dekh loon toh mera din ban jaata hai yaar
+                bachha
+
+                Love you so much bachha meri life mein aane ke liye
+
+                YRR BABBEEE MERI LIFE KO ITNI SPECIAL ITNI MAST HAR TIME MERE SUKHDUKH MAI SATH DNE KE LIYE LOVE YOUUUU
+                SO MUCHHH BACCHA ISHUDAAAA UMAAHH BABBEEE ❤️</p>
+
+            <div class="note">Forever Your Smit ♡</div>
+
+        </div>
+
+    </section>
+
+    <!-- REASONS I LOVE YOU -->
+
+    <section id="reasons">
+
+        <div class="small">A LITTLE SECRET</div>
+        <h2 class="heading">Reasons I Love You 💗</h2>
+        <div class="line"></div>
+
+        <div class="writing-card">
+
+            <h3>Why I Love You Babbee ♡</h3>
+
+            <p id="reasonDisplay">Ishu bachcha main aapse bahut pyaar karta hoon ❤️
+
+                Aapse pyaar karne ki wajah aapki masoomiyat aapka pyaar aapki care aapka daantna aapka roothna aapka
+                manana aur aapka gussa hona hai
+
+                Har time pagal jaise nakhre karna har time naye naye mood banate rehna kabhi main late ho jaun toh
+                mujhpe gussa karna aur message karna bhool jaun toh mujhe daant dena
+
+                Bachcha aapka ye chhoti chhoti baatein mujhe bahut achhi lagti hain aur pata hai aap mera bilkul meri
+                maa ki tarah khayal rakhti ho yaar Aapka mujhe samjhana meri fikar karna aur meri har chhoti baat ka
+                dhyan rakhna mujhe bahut special feel karata hai
+
+                Kabhi kabhi main sochta hoon ki meri life mein aap aayi hi kyun itni special bankar aur phir samajh aata
+                hai ki aap jaisi ho bilkul waisi hi mujhe chahiye thi
+
+                Main aapse sirf aapki achhi baaton ki wajah se nahi balki aapki har ek chhoti badi aadat ki wajah se
+                pyaar karta hoon Aapka bachpana aapki shararatein aur aapka mere liye itna pyaar jatana mere liye bahut
+                maayne rakhta hai
+
+                Meri life mein aane ke liye aur mujhe itna saara pyaar dene ke liye thank you bachcha Main hamesha aapki
+                khushi ki wajah banna chahta hoon aur aapko utna hi pyaar dena chahta hoon jitna aap mujhe deti ho
+
+                I love you so much meri Ishu bachcha ❤️🥹
+
+                Aap meri bahut special ho baby aur main aapse bahut bahut bahut pyaar karta hoon ❤️ ❤️</p>
+
+
+            <div class="saved-note">Written with love by your Smit ♡</div>
+
+        </div>
+
+    </section>
+
+    <!-- OUR LITTLE PROMISES -->
+
+    <section id="promises">
+
+        <div class="small">SOME WORDS FROM MY HEART</div>
+        <h2 class="heading">Our Little Promises 🫶</h2>
+        <div class="line"></div>
+
+        <div class="writing-card">
+
+            <h3>My Promises To You Babbee 💗</h3>
+
+            <p id="promiseDisplay">Ishu bachha aapse kuch promises hain jo mai hamesha nibhana chahta hu Bachcha Ishuda
+                main aapse promise karta hoon ki main hamesha aapki life mein aise hi pyaar bharta rahunga aur aapko
+                hamesha bahut saara pyaar deta rahunga ❤️
+
+                Ishuda har sukh dukh mein main aapke saath khada rahunga aur kabhi aapka saath nahi chhodunga Bachcha
+                zindagi mein chahe kitni bhi mushkilein aayein hum dono milkar har cheez ka saamna karenge
+
+                Main hamesha aapki care karunga aapki respect karunga aapki feelings samjhunga aur har baar aapko
+                samajhne ki poori koshish karunga Kabhi aapko akela mehsoos nahi hone dunga
+
+                Aur bachcha ek promise aur hai ki main aapse shaadi zaroor karunga Ye mera dil se kiya hua vaada hai
+                Main apni taraf se hamare is sapne ko sach karne ki poori koshish karunga Bas hum dono ek doosre ka
+                saath aur bharosa banaye rakhenge
+
+                Mujhe aapke saath apni poori zindagi bitani hai aapke saath har chhoti badi khushi jeeni hai aur ek din
+                aapko apni dulhan banta dekhna hai ❤️
+
+                Ye mera promise hai meri Ishu bachcha Main aapse bahut bahut pyaar karta hoon aur hamesha aapki khushi
+                aur izzat ka khayal rakhunga
+
+                I love you so much meri bachcha ❤️🥹❤️</p>
+
+
+            <div class="saved-note">A promise made from the heart ♡</div>
+
+        </div>
+
+    </section>
+
+    <!-- SECRET MESSAGE -->
+
+    <section id="secret">
+
+        <div class="small">ONLY FOR MY ISHUUU</div>
+        <h2 class="heading">A Secret For You 💌</h2>
+        <div class="line"></div>
+
+        <p>There is something hidden for you babbee</p>
+
+        <div class="envelope" onclick="openSecret()">
+            💌
+        </div>
+
+        <button class="btn" onclick="openSecret()">
+            OPEN YOUR SECRET MESSAGE 🎀
+        </button>
+
+        <div id="secretMessage" class="secret-message hidden">
+
+            <h2 class="heading">For My Sunshine ♡</h2>
+
+            <p>
+                Ishu bachha pata hai aap meri life ka ek bahut special part ho.
+
+                Aapki smile, aapki baatein aur aapka cute sa gussa sab mere liye special hai.
+
+                Distance chahe jitna bhi ho, meri good wishes aur care hamesha aapke saath rahegi.
+
+                Thank you for being YOU.
+
+                LOVE YOU SO MUCH MERA BETTUUUU ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FINAL SURPRISE -->
+
+    <section>
+
+        <div class="small">THE LAST LITTLE SURPRISE</div>
+
+        <h2 class="heading">One More Thing... 🎀</h2>
+
+        <div class="line"></div>
+
+        <p>There is something I want you to know.</p>
+
+        <button class="btn" onclick="showLove()">
+            CLICK FOR YOUR SURPRISE 🎀
+        </button>
+
+        <div id="final" class="hidden">
+            I LOVE YOU SO MUCHHH BACCHAA ISHUUUDAAA ❤️
+        </div>
+
+        <p id="last" class="hidden" style="line-height:2;margin-top:20px">
+            YOU ARE MY FAVOURITE AND SPECIAL PERSON MERA BETTUUUU SUNSHINE LOVE YOU BETTUUUU ♡
+        </p>
+
+    </section>
+
+    <!-- LAST QUESTION -->
+
+    <section id="proposal" class="proposal-section">
+
+        <div class="small">ONE QUESTION FOR YOU</div>
+
+        <h2 class="heading">SPECIAL QUESTION... 💌</h2>
+
+        <div class="line"></div>
+
+        <div class="box proposal-box">
+
+            <div class="proposal-ring">💍❤️</div>
+
+            <h1>WILL YOU MARRY ME BACHHAA ISHUDAAAA?</h1>
+
+            <p>
+                MY FAVOURITE CHAPTER OF MY LIFE IS JUST YOU BETTUUUU.
+
+                I want to make countless beautiful memories with you.
+
+                ❤️
+            </p>
+
+            <div class="proposal-buttons">
+
+                <button class="btn yes-btn" onclick="proposalYes()">
+                    YES ❤️
+                </button>
+
+                <button class="btn no-btn" onclick="proposalNo()">
+                    NO 🙈
+                </button>
+
+            </div>
+
+            <h2 id="proposal-message"></h2>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>♡ MADE WITH LOVE ♡</p>
+
+        <h2 style="font-family:'Dancing Script';font-size:30px">
+            Smit & Ishu
+        </h2>
+
+        <p>Our little world, our beautiful story.</p>
+
+        <p>MADE FOR MY SUNSHINE ❤️</p>
+
+    </footer>
+
+    <script>
+
+        /* NAVIGATION */
+
+        function goTo(id) {
+            document.getElementById(id).scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+
+        /* SAVE REASONS */
+
+        function saveReason() {
+
+            const text = document.getElementById("reasonInput").value.trim();
+
+            if (text === "") {
+                alert("Bachha pehle apni reasons likho ❤️");
+                return;
+            }
+
+            document.getElementById("reasonDisplay").innerText = text;
+
+            localStorage.setItem("ishuReasons", text);
+
+            document.getElementById("reasonInput").value = "";
+
+            alert("Your reasons are saved babbee ❤️");
+
+        }
+
+        /* SAVE PROMISES */
+
+        function savePromise() {
+
+            const text = document.getElementById("promiseInput").value.trim();
+
+            if (text === "") {
+                alert("Pehle apne promises likho ❤️");
+                return;
+            }
+
+            document.getElementById("promiseDisplay").innerText = text;
+
+            localStorage.setItem("ishuPromises", text);
+
+            document.getElementById("promiseInput").value = "";
+
+            alert("Your promises are saved babbee 💗");
+
+        }
+
+        /* LOAD SAVED TEXT */
+
+        window.addEventListener("DOMContentLoaded", function () {
+
+            const savedReason = localStorage.getItem("ishuReasons");
+
+            const savedPromise = localStorage.getItem("ishuPromises");
+
+            if (savedReason) {
+                document.getElementById("reasonDisplay").innerText = savedReason;
+            }
+
+            if (savedPromise) {
+                document.getElementById("promiseDisplay").innerText = savedPromise;
+            }
+
+        });
+
+        /* SECRET MESSAGE */
+
+        function openSecret() {
+
+            document.getElementById("secretMessage")
+                .classList.remove("hidden");
+
+            document.getElementById("secretMessage")
+                .scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+
+        }
+
+        /* FINAL SURPRISE */
+
+        function showLove() {
+
+            document.getElementById("final")
+                .classList.remove("hidden");
+
+            document.getElementById("last")
+                .classList.remove("hidden");
+
+        }
+
+        /* PROPOSAL */
+
+        function proposalYes() {
+
+            document.getElementById("proposal-message").innerHTML =
+                "I LOVE YOU ISHUUU ❤️💍 YOU ARE SO SPECIAL TO ME!";
+
+        }
+
+        function proposalNo() {
+
+            document.getElementById("proposal-message").innerHTML =
+                "That's okay Ishuuu ❤️ Take your time!";
+
+        }
+
+        /* FLOATING HEARTS */
+
+        function createHeart() {
+
+            const heart = document.createElement("div");
+
+            heart.className = "heart";
+
+            heart.innerHTML = ["♡", "♥", "✿", "✨", "💗"][
+                Math.floor(Math.random() * 5)
+            ];
+
+            heart.style.left = Math.random() * 100 + "vw";
+
+            heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+            heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 10000);
+
+        }
+
+        setInterval(createHeart, 1000);
+
+    </script>
+
+</body>
+
+</html>

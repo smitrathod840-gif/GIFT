@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprehensive HTML Reference Page</title>
+    <style>
+        /* Optional basic styles for page structure and readability */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #7ea21a;
+            color: #ec0808;
+        }
+
+        header,
+        nav,
+        main,
+        section,
+        footer {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(211, 10, 134, 0.05);
+        }
+
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #0066cc;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #309c0f;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #0e63b9;
+        }
+
+        code,
+        pre {
+            background: #d70b60;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+
+        pre {
+            padding: 15px;
+            display: block;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. HEADER SECTION -->
+    <header id="top">
+        <h1>Welcome to the Ultimate HTML Showcase</h1>
+        <p>This long-form code is designed to present a wide variety of essential HTML elements in one place.</p>
+    </header>
+
+    <!-- 2. NAVIGATION BAR -->
+    <nav>
+        <a href="#text-formatting">Text Formatting</a>
+        <a href="#lists-links">Lists & Links</a>
+        <a href="#media-content">Media</a>
+        <a href="#tables-data">Tables</a>
+        <a href="#forms-inputs">Forms</a>
+    </nav>
+
+    <!-- MAIN CONTENT AREA -->
+    <main>
+
+        <!-- 3. TEXT FORMATTING & STRUCTURE SECTION -->
+        <section id="text-formatting">
+            <h2>1. Typography & Text Formatting</h2>
+            <p>HTML offers six levels of section headings. This section header uses an <code>&lt;h2&gt;</code> tag.</p>
+
+            <h3>Heading Level 3</h3>
+            <h4>Heading Level 4</h4>
+
+            <p>Paragraphs are handled via the <code>&lt;p&gt;</code> element. You can emphasize text by making it
+                <strong>strong / bold</strong> or <em>emphasized / italicized</em>.
+            </p>
+
+            <p>We can also track changes using the <del>deleted text tag</del> or show <ins>inserted text</ins>
+                alongside <mark>highlighted text</mark>. Here is a formula: H<sub>2</sub>O (subscript) and E =
+                mc<sup>2</sup> (superscript).</p>
+
+            <blockquote>
+                "This is a blockquote element, useful for longer passages pulled from external sources."
+                <cite>— HTML Specification Guidelines</cite>
+            </blockquote>
+
+            <p>The code snippet below uses a <code>&lt;pre&gt;</code> tag to maintain original whitespace and
+                formatting:</p>
+            <pre>
+function sayHello() {
+    console.log("Hello, World!");
+}
+</pre>
+        </section>
+
+        <!-- 4. LISTS AND LINKS SECTION -->
+        <section id="lists-links">
+            <h2>2. Lists and Navigation Links</h2>
+
+            <h3>Unordered List</h3>
+            <ul>
+                <li>Frontend Frameworks
+                    <ul>
+                        <li>React</li>
+                        <li>Vue</li>
+                    </ul>
+                </li>
+                <li>Backend Technologies</li>
+                <li>Database Management Systems</li>
+            </ul>
+
+            <h3>Ordered List</h3>
+            <ol>
+                <li>Plan the database schema</li>
+                <li>Write the backend logic</li>
+                <li>Design the user interface</li>
+            </ol>
+
+            <h3>Description List</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language, the standard structure for a web document.</dd>
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets, used to style the visual presentation.</dd>
+            </dl>
+
+            <h3>Hyperlink Types</h3>
+            <p>Links can connect to <a href="https://example.com" target="_blank" rel="noopener">External Websites</a>,
+                jump down to an anchor target like the <a href="#top">Top of this Page</a>, or launch a desktop client
+                using a <a href="mailto:support@example.com">Mailto Link</a>.</p>
+        </section>
+
+        <!-- 5. MEDIA & EMBEDDED CONTENT SECTION -->
+        <section id="media-content">
+            <h2>3. Images, Audio, and Video</h2>
+
+            <p>Images display visual assets with alternative text fallback constraints:</p>
+            <figure>
+                <img src="https://placeholder.com" alt="Placeholder graphic showcasing standard aspect ratio layout"
+                    style="max-width:100%; height:auto;">
+                <figcaption>Figure 1: Example placeholder image layout.</figcaption>
+            </figure>
+
+            <p>Embedded standard HTML5 video player framework:</p>
+            <video width="100%" max-width="400" controls>
+                <source src="movie.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <p>Embedded native audio playback controller:</p>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <!-- 6. TABLES SECTION -->
+        <section id="tables-data">
+            <h2>4. Structured Tables</h2>
+            <p>Tables manage clean datasets with structural separation:</p>
+            <table>
+                <caption>Monthly Team Performance Analytics</caption>
+                <thead>
+                    <tr>
+                        <th>Employee ID</th>
+                        <th>Full Name</th>
+                        <th>Department</th>
+                        <th>Quarterly Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#001</td>
+                        <td>Jane Doe</td>
+                        <td>Engineering</td>
+                        <td>94% Complete</td>
+                    </tr>
+                    <tr>
+                        <td>#002</td>
+                        <td>John Smith</td>
+                        <td>Design</td>
+                        <td>88% Complete</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Team Summary Average</td>
+                        <td>91%</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- 7. INTERACTIVE FORMS SECTION -->
+        <section id="forms-inputs">
+            <h2>5. Forms and Form Inputs</h2>
+            <form action="/submit-form" method="POST">
+
+                <fieldset>
+                    <legend>Personal Credentials</legend>
+
+                    <p>
+                        <label for="username">Username:</label><br>
+                        <input type="text" id="username" name="username" placeholder="e.g., dev_user" required>
+                    </p>
+
+                    <p>
+                        <label for="useremail">Email Address:</label><br>
+                        <input type="email" id="useremail" name="useremail" placeholder="name@example.com" required>
+                    </p>
+
+                    <p>
+                        <label for="userpass">Password:</label><br>
+                        <input type="password" id="userpass" name="userpass" required>
+                    </p>
+                </fieldset>
+
+                <fieldset style="margin-top: 15px;">
+                    <legend>Preferences and Choices</legend>
+
+                    <p>Select your native language environment:</p>
+                    <input type="radio" id="lang-html" name="fav_language" value="HTML" checked>
+                    <label for="lang-html">HTML</label><br>
+                    <input type="radio" id="lang-css" name="fav_language" value="CSS">
+                    <label for="lang-css">CSS</label><br>
+                    <input type="radio" id="lang-js" name="fav_language" value="JavaScript">
+                    <label for="lang-js">JavaScript</label>
+
+                    <p>Which notifications do you prefer?</p>
+                    <input type="checkbox" id="notify-email" name="notify" value="email">
+                    <label for="notify-email">Email Updates</label><br>
+                    <input type="checkbox" id="notify-sms" name="notify" value="sms">
+                    <label for="notify-sms">SMS Texts</label>
+
+                    <p>
+                        <label for="user-role">Select System Role:</label><br>
+                        <select id="user-role" name="role">
+                            <option value="subscriber">Subscriber</option>
+                            <option value="editor">Editor</option>
+                            <option value="admin">Administrator</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="comments">Additional Notes:</label><br>
+                        <textarea id="comments" name="comments" rows="4" cols="40"
+                            placeholder="Type your text feedback here..."></textarea>
